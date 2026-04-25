@@ -1,0 +1,126 @@
+.content {
+    padding: 25px;
+    margin-left: 250px;
+    margin-top: 85px;
+}
+
+/* Header Section */
+.page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.page-head h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1d3557;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #457b9d;
+    padding: 10px 16px;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #1d3557;
+    box-shadow: 0 4px 12px rgba(69, 123, 157, 0.4);
+}
+
+.btn-warning, .btn-danger {
+    padding: 7px 12px;
+    color: #fff;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.btn-warning { background: #e9c46a; }
+.btn-danger { background: #e63946; }
+
+.btn-warning:hover { background: #d4a838; }
+.btn-danger:hover { background: #c71c2b; }
+
+/* Table Modern */
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.modern-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.modern-table th {
+    padding: 12px;
+    background: #1d3557;
+    color: white;
+    text-align: left;
+}
+
+.modern-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.modern-table tr:hover {
+    background: #f7f7f7;
+}
+
+.action-col {
+    text-align: center;
+}
+
+/* Tag Benefit/Cost */
+.tag {
+    padding: 5px 10px;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.benefit { background: #2a9d8f; }
+.cost { background: #e76f51; }
+
+/* Form Modern */
+.form-card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+    max-width: 450px;
+}
+
+.modern-form input,
+.modern-form select {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.modern-form input:focus,
+.modern-form select:focus {
+    border-color: #457b9d;
+    box-shadow: 0 0 5px rgba(69,123,157,0.4);
+}
+
+.modern-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+    color: #1d3557;
+}

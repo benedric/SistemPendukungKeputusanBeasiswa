@@ -1,0 +1,149 @@
+/* Container utama */
+.main-content {
+    margin-top: 80px;
+    margin-left: 280px;
+    padding: 30px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f6fc;
+    min-height: calc(100vh - 80px);
+}
+
+/* Header halaman */
+.page-header, h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Tombol Tambah / Simpan / Update */
+.btn-add, .btn-save, .btn-edit, .btn-delete {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-add, .btn-save {
+    background: #5865f2;
+    color: white;
+}
+
+.btn-add:hover, .btn-save:hover {
+    background: #4752c4;
+}
+
+.btn-edit {
+    background: #ffba00;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #e6a700;
+}
+
+.btn-delete {
+    background: #e7515a;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #c9434f;
+}
+
+/* Tabel responsif */
+.table-responsive {
+    overflow-x: auto;
+}
+
+.table-modern {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.table-modern thead tr {
+    background: #5865f2;
+    color: #fff;
+    font-weight: bold;
+}
+
+.table-modern th, .table-modern td {
+    padding: 12px;
+    text-align: center;
+}
+
+.table-modern tbody tr {
+    background: #fff;
+    transition: 0.2s;
+}
+
+.table-modern tbody tr:hover {
+    background: #f0f2ff;
+}
+
+/* Input angka untuk nilai 1-5 */
+input[type=number].input-nilai {
+    width: 60px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+    transition: 0.3s;
+}
+
+input[type=number].input-nilai:focus {
+    border-color: #5865f2;
+    box-shadow: 0 0 5px rgba(88,101,242,0.3);
+}
+
+/* Pesan sukses dan error */
+.alert-success {
+    background: #e0f8e9;
+    color: #2b7a3a;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.alert-error {
+    background: #ffe0e0;
+    color: #b32a2a;
+    padding: 12px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Form label */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 500;
+}
+
+/* Form select input */
+form select {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    width: 100%;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+form select:focus {
+    border-color: #5865f2;
+    box-shadow: 0 0 5px rgba(88,101,242,0.3);
+}
+
+/* Button container alignment */
+form button {
+    margin-top: 20px;
+}
